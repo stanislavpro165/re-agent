@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config
+.env
+*.local
+
+# Logs
+*.log
+logs/
+
+# Analysis artifacts
+output/
+samples/
+*.exe
+*.dll
+*.elf
+*.bin
+
+# Token count dumps
+*token_count*.json
+*report_cache*.json
