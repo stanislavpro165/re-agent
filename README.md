@@ -2,7 +2,7 @@
   <h1>🔬 RE-Agent Framework</h1>
   <p><strong>Multi-Agent AI Orchestration for Reverse Engineering</strong></p>
   <p>
-    <a href="https://github.com/stanislavpro165/re-agent-framework/blob/main/LICENSE">
+    <a href="https://github.com/stanislavpro165/re-agent/blob/main/LICENSE">
       <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT">
     </a>
     <a href="https://python.org">
@@ -96,7 +96,7 @@ Binary (.exe/.elf/.bin)         ──→   Comprehensive Report
 
 ```bash
 # Clone the repository
-git clone https://github.com/stanislavpro165/re-agent-framework.git
+git clone https://github.com/stanislavpro165/re-agent.git
 cd re-agent-framework
 
 # Install dependencies
